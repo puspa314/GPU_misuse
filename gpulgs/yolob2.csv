@@ -1,0 +1,8 @@
+timestamp, utilization.gpu [%], utilization.memory [%], power.draw [W], clocks.current.sm [MHz], clocks.current.memory [MHz], memory.used [MiB], temperature.gpu
+2026/03/05 19:03:19.356, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
+2026/03/05 19:03:20.358, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
+2026/03/05 19:03:21.359, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
+2026/03/05 19:03:22.359, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
+2026/03/05 19:03:23.360, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
+2026/03/05 19:03:24.360, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
+2026/03/05 19:03:25.360, 0 %, 0 %, [N/A], 210 MHz, 405 MHz, 60 MiB, 33
